@@ -1,0 +1,11 @@
+C:\Programing\Rust\ChaiBot-Rust\target\debug\deps\libtinyvec-2b8791e06eb9f846.rmeta: C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src/lib.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\array.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\array\const_generic_impl.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\arrayvec.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\arrayvec_drain.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\slicevec.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\tinyvec.rs
+
+C:\Programing\Rust\ChaiBot-Rust\target\debug\deps\tinyvec-2b8791e06eb9f846.d: C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src/lib.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\array.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\array\const_generic_impl.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\arrayvec.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\arrayvec_drain.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\slicevec.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\tinyvec.rs
+
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src/lib.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\array.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\array\const_generic_impl.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\arrayvec.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\arrayvec_drain.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\slicevec.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\tinyvec-1.10.0\src\tinyvec.rs:

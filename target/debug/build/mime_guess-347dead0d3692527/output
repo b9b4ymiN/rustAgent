@@ -1,0 +1,1 @@
+cargo:rustc-env=MIME_TYPES_GENERATED_PATH=C:\Programing\Rust\ChaiBot-Rust\target\debug\build\mime_guess-347dead0d3692527\out\mime_types_generated.rs

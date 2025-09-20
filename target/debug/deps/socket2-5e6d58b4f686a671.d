@@ -1,0 +1,11 @@
+C:\Programing\Rust\ChaiBot-Rust\target\debug\deps\libsocket2-5e6d58b4f686a671.rmeta: C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src/lib.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\sockaddr.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\socket.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\sockref.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\sys\windows.rs
+
+C:\Programing\Rust\ChaiBot-Rust\target\debug\deps\libsocket2-5e6d58b4f686a671.rlib: C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src/lib.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\sockaddr.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\socket.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\sockref.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\sys\windows.rs
+
+C:\Programing\Rust\ChaiBot-Rust\target\debug\deps\socket2-5e6d58b4f686a671.d: C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src/lib.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\sockaddr.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\socket.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\sockref.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\sys\windows.rs
+
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src/lib.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\sockaddr.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\socket.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\sockref.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\socket2-0.5.10\src\sys\windows.rs:

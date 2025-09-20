@@ -1,0 +1,12 @@
+C:\Programing\Rust\ChaiBot-Rust\target\debug\deps\libhttparse-861b1e1c6ebcbe2a.rmeta: C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src/lib.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\iter.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\macros.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\simd\mod.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\simd\swar.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\simd\sse42.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\simd\avx2.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\simd\runtime.rs
+
+C:\Programing\Rust\ChaiBot-Rust\target\debug\deps\httparse-861b1e1c6ebcbe2a.d: C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src/lib.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\iter.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\macros.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\simd\mod.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\simd\swar.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\simd\sse42.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\simd\avx2.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\simd\runtime.rs
+
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src/lib.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\iter.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\macros.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\simd\mod.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\simd\swar.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\simd\sse42.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\simd\avx2.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\httparse-1.10.1\src\simd\runtime.rs:

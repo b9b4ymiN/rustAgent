@@ -1,0 +1,11 @@
+C:\Programing\Rust\ChaiBot-Rust\target\debug\deps\libwinapi_util-8635ea9dcc6d6405.rmeta: C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src/lib.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\console.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\file.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\sysinfo.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\win.rs
+
+C:\Programing\Rust\ChaiBot-Rust\target\debug\deps\libwinapi_util-8635ea9dcc6d6405.rlib: C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src/lib.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\console.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\file.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\sysinfo.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\win.rs
+
+C:\Programing\Rust\ChaiBot-Rust\target\debug\deps\winapi_util-8635ea9dcc6d6405.d: C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src/lib.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\console.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\file.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\sysinfo.rs C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\win.rs
+
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src/lib.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\console.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\file.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\sysinfo.rs:
+C:\Users\bfipa\.cargo\registry\src\index.crates.io-6f17d22bba15001f\winapi-util-0.1.11\src\win.rs:
