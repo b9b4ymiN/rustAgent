@@ -1,1 +1,0 @@
-{"rustc":9140812056568970562,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[10330272367272526471,"build_script_build",false,3747442694399589826]],"local":[{"RerunIfChanged":{"output":"debug\\build\\utoipa-swagger-ui-50c5abb85b292065\\output","paths":["res/swagger-ui-5.3.1.zip"]}}],"rustflags":[],"metadata":0,"config":0,"compile_kind":0}
