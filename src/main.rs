@@ -10,6 +10,8 @@ use axum::{
     Router,
 };
 use config::AppConfig;
+use crate::core::ChatBot;
+use api::endpoints::AppState;
 use std::sync::Arc;
 use tower::ServiceBuilder;
 use tower_http::{cors::CorsLayer, trace::TraceLayer};
@@ -33,8 +35,14 @@ async fn main() -> Result<()> {
     tracing::info!("Starting ChaiBot API v{}", config.api.version);
     tracing::info!("Server will run on: {}", addr);
 
+    // Create chatbot with config
+    let chatbot = ChatBot::new(config.clone());
+
     // Create shared app state
-    let app_state = Arc::new(config);
+    let app_state = Arc::new(AppState {
+        config: Arc::new(config),
+        chatbot,
+    });
 
     // Prepare OpenAPI documentation handlers
     let (openapi_spec, swagger_html) = openapi_assets();

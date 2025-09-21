@@ -91,8 +91,11 @@ impl Default for AppConfig {
                 base_url: "https://generativelanguage.googleapis.com/v1beta".to_string(),
                 api_key: env::var("GEMINI_API_KEY").ok(),
                 timeout: 120.0,
-                default_model: "gemini-pro".to_string(),
+                default_model: "gemini-2.0-flash".to_string(),
                 supported_models: vec![
+                    "gemini-2.0-flash".to_string(),
+                    "gemini-1.5-flash".to_string(),
+                    "gemini-1.5-pro".to_string(),
                     "gemini-pro".to_string(),
                     "gemini-pro-vision".to_string(),
                 ],

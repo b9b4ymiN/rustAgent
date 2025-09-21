@@ -1,4 +1,5 @@
 use crate::config::AppConfig;
+use crate::core::ChatBot;
 use crate::models::*;
 use axum::{
     extract::{Path, State},
@@ -10,7 +11,10 @@ use std::collections::HashMap;
 use std::sync::Arc;
 use utoipa;
 
-type AppState = Arc<AppConfig>;
+pub struct AppState {
+    pub config: Arc<AppConfig>,
+    pub chatbot: ChatBot,
+}
 
 #[utoipa::path(
     get,
@@ -20,7 +24,7 @@ type AppState = Arc<AppConfig>;
         (status = 200, description = "Health check response", body = HealthResponse)
     )
 )]
-pub async fn health(State(_config): State<AppState>) -> Json<HealthResponse> {
+pub async fn health(State(_state): State<Arc<AppState>>) -> Json<HealthResponse> {
     Json(HealthResponse {
         status: "healthy".to_string(),
         timestamp: Utc::now().to_rfc3339(),
@@ -36,13 +40,13 @@ pub async fn health(State(_config): State<AppState>) -> Json<HealthResponse> {
         (status = 200, description = "System information", body = SystemInfo)
     )
 )]
-pub async fn system_info(State(config): State<AppState>) -> Json<SystemInfo> {
+pub async fn system_info(State(state): State<Arc<AppState>>) -> Json<SystemInfo> {
     let mut available_providers = Vec::new();
 
-    for (provider_name, provider_config) in &config.providers {
+    for (provider_name, provider_config) in &state.config.providers {
         let provider_info = ProviderInfo {
             name: provider_config.name.clone(),
-            available: config.is_provider_available(provider_name),
+            available: state.config.is_provider_available(provider_name),
             supported_models: provider_config.supported_models.clone(),
             default_model: provider_config.default_model.clone(),
             configuration: None,
@@ -60,10 +64,10 @@ pub async fn system_info(State(config): State<AppState>) -> Json<SystemInfo> {
     ];
 
     Json(SystemInfo {
-        version: config.api.version.clone(),
+        version: state.config.api.version.clone(),
         available_providers,
         available_tools,
-        default_provider: config.default_provider.clone(),
+        default_provider: state.config.default_provider.clone(),
     })
 }
 
@@ -75,13 +79,13 @@ pub async fn system_info(State(config): State<AppState>) -> Json<SystemInfo> {
         (status = 200, description = "List of providers", body = ProvidersResponse)
     )
 )]
-pub async fn get_providers(State(config): State<AppState>) -> Json<ProvidersResponse> {
+pub async fn get_providers(State(state): State<Arc<AppState>>) -> Json<ProvidersResponse> {
     let mut providers = HashMap::new();
 
-    for (provider_name, provider_config) in &config.providers {
+    for (provider_name, provider_config) in &state.config.providers {
         let provider_info = ProviderInfo {
             name: provider_config.name.clone(),
-            available: config.is_provider_available(provider_name),
+            available: state.config.is_provider_available(provider_name),
             supported_models: provider_config.supported_models.clone(),
             default_model: provider_config.default_model.clone(),
             configuration: None,
@@ -96,7 +100,7 @@ pub async fn get_providers(State(config): State<AppState>) -> Json<ProvidersResp
 
     Json(ProvidersResponse {
         providers,
-        default_provider: config.default_provider.clone(),
+        default_provider: state.config.default_provider.clone(),
         available_count,
     })
 }
@@ -115,16 +119,16 @@ pub async fn get_providers(State(config): State<AppState>) -> Json<ProvidersResp
 )]
 pub async fn get_provider(
     Path(provider_name): Path<String>,
-    State(config): State<AppState>,
+    State(state): State<Arc<AppState>>,
 ) -> Result<Json<ProviderInfo>, (StatusCode, Json<ErrorResponse>)> {
-    if let Some(provider_config) = config.providers.get(&provider_name) {
+    if let Some(provider_config) = state.config.providers.get(&provider_name) {
         let mut configuration = serde_json::Map::new();
         configuration.insert("base_url".to_string(), serde_json::Value::String(provider_config.base_url.clone()));
         configuration.insert("timeout".to_string(), serde_json::Value::Number(serde_json::Number::from_f64(provider_config.timeout).unwrap()));
 
         let provider_info = ProviderInfo {
             name: provider_config.name.clone(),
-            available: config.is_provider_available(&provider_name),
+            available: state.config.is_provider_available(&provider_name),
             supported_models: provider_config.supported_models.clone(),
             default_model: provider_config.default_model.clone(),
             configuration: Some(serde_json::Value::Object(configuration)),
@@ -151,7 +155,7 @@ pub async fn get_provider(
         (status = 200, description = "List of tools", body = ToolsResponse)
     )
 )]
-pub async fn get_tools(State(_config): State<AppState>) -> Json<ToolsResponse> {
+pub async fn get_tools(State(_state): State<Arc<AppState>>) -> Json<ToolsResponse> {
     // TODO: Get tools from tool manager
     let tools = vec![
         ToolInfo {
@@ -182,7 +186,7 @@ pub async fn get_tools(State(_config): State<AppState>) -> Json<ToolsResponse> {
 - Making HTTP requests
 - Searching text
 - Getting weather information
-
+** (professional in thai and english language. Can answer in Thai and English language)**
 When you need to use a tool, format your response as: TOOL_USE: tool_name(parameters)"#;
 
     Json(ToolsResponse {
@@ -204,7 +208,7 @@ When you need to use a tool, format your response as: TOOL_USE: tool_name(parame
     )
 )]
 pub async fn chat(
-    State(config): State<AppState>,
+    State(state): State<Arc<AppState>>,
     Json(request): Json<ChatRequest>,
 ) -> Result<Json<ChatResponse>, (StatusCode, Json<ErrorResponse>)> {
     // Validate request
@@ -220,7 +224,7 @@ pub async fn chat(
     }
 
     // Check if provider is available
-    if !config.is_provider_available(&request.provider) {
+    if !state.config.is_provider_available(&request.provider) {
         return Err((
             StatusCode::BAD_REQUEST,
             Json(ErrorResponse {
@@ -231,19 +235,16 @@ pub async fn chat(
         ));
     }
 
-    // TODO: Implement actual chat logic with ChatBot
-    let start_time = std::time::Instant::now();
-
-    // For now, return a placeholder response
-    let response = format!("This is a placeholder response to: {}", request.message);
-
-    let execution_time = start_time.elapsed().as_secs_f64();
-
-    Ok(Json(ChatResponse {
-        response,
-        tools_used: vec![], // TODO: Implement tool usage tracking
-        execution_time,
-        provider: request.provider,
-        model: request.model,
-    }))
+    // Use actual ChatBot implementation
+    match state.chatbot.chat(&request).await {
+        Ok(response) => Ok(Json(response)),
+        Err(e) => Err((
+            StatusCode::INTERNAL_SERVER_ERROR,
+            Json(ErrorResponse {
+                error: "Chat processing failed".to_string(),
+                details: Some(e.to_string()),
+                timestamp: Utc::now().to_rfc3339(),
+            }),
+        ))
+    }
 }
